@@ -12,21 +12,21 @@
 ## 🎮 Perintah
 
 - `!go` — 🎁 mendapatkan Pokémon
-- `!feed` — 🍖 memberi makan Pokémon dan memulihkan HP
 - `!attack @pengguna` — ⚔️ menantang pengguna lain untuk bertarung
+- `!feed` — 🍖 memberi makan Pokémon dan memulihkan HP
 
 ## 📖 Cara Kerja
 
 Gunakan `!go` untuk mendapatkan Pokémon. Bot akan menampilkan Pokémon yang kamu dapat beserta HP dan kekuatannya. 🎉
 
-Gunakan `!feed` untuk memulihkan HP Pokémon. 🍖💚 Untuk bertarung, ketik `!attack` lalu sebut pengguna lain. Bot akan memulai pertarungan menggunakan Pokémon masing-masing! ⚔️🔥
+Ketik `!attack` lalu sebut pengguna lain untuk memulai pertarungan Pokémon. ⚔️🔥 Gunakan `!feed` untuk memberi makan Pokémon dan memulihkan HP-nya. 🍖💚
 
 ## 📸 Tangkapan Layar
-
-### 🍖 Pokémon dan pemulihan HP
-
-![Bot menampilkan Pokémon dan memulihkan HP](<Screenshot 2026-11-28 120052.png>)
 
 ### ⚔️ Pertarungan Pokémon
 
 ![Bot menjalankan pertarungan Pokémon](<Screenshot 2026-11-28 120101.png>)
+
+### 🍖 Pokémon dan pemulihan HP
+
+![Bot menampilkan Pokémon dan memulihkan HP](<Screenshot 2026-11-28 120052.png>)
