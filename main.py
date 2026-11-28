@@ -3,6 +3,7 @@ from discord.ext import commands
 from config import token
 from logic import Pokemon, Wizard,  Fighter
 import random
+from datetime import datetime, timedelta
 
 
 # Setting up intents for the bot
@@ -57,4 +58,22 @@ async def attack(ctx):
             await ctx.send("Kedua player harus memiliki Pokémon untuk memulai pertempuran!")  # Mengumumkan bahwa setidaknya salah satu petarung tidak memiliki Pokémon 
     else:
         await ctx.send("Tentukan pengguna yang ingin Kalian serang dengan menyebut mereka.")  # Meminta untuk menyebutkan pengguna untuk menyerang
+
+@bot.command()
+async def info(ctx):
+    author = ctx.author.name
+    if author in Pokemon.pokemons:
+        pok = Pokemon.pokemons[author]
+        await ctx.send(await pok.info())
+    else:
+        await ctx.send("Anda tidak memiliki Pokémon!")
+
+@bot.command()
+async def feed(ctx):
+    if ctx.author.name in Pokemon.pokemons:
+        pok = Pokemon.pokemons[ctx.author.name]
+        respond = await pok.feed()
+        await ctx.send(respond)
+    else:
+        await ctx.send("Anda tidak memiliki Pokémon!")
 bot.run(token)
